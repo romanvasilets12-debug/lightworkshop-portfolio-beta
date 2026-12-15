@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Майстерня Світла — сервіс та налаштування обладнання (Демо портфоліо)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <span>Майстерня Світла</span>
+        <span class="logo-mark" aria-hidden="true"></span>
+      </a>
+      <nav class="nav">
+        <a href="#services">Послуги</a>
+        <a href="#pricing">Тарифи</a>
+        <a href="#faq">FAQ</a>
+        <a href="#request">Заявка</a>
+      </nav>
+      <a href="#request" class="header-cta">Записатися</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Демо-лендинг • Портфоліо Романа В.Є.</span>
+
+          <div class="hero-title-row">
+            <h1>Налаштування та сервіс техніки без зайвих очікувань</h1>
+
+            <div class="lamp-stage" id="lamp-stage">
+              <div class="lamp-cord" aria-hidden="true"></div>
+              <button
+                type="button"
+                id="bulb-toggle"
+                class="bulb-button is-off"
+                aria-pressed="false"
+                aria-label="Увімкнути або вимкнути лампочку"
+              >
+                <span class="bulb-glow" aria-hidden="true"></span>
+                <span class="bulb-glass" aria-hidden="true">
+                  <span class="bulb-filament"></span>
+                </span>
+                <span class="bulb-base" aria-hidden="true"></span>
+              </button>
+              <p class="lamp-caption" id="lamp-caption">Натисніть — світло вимкнено</p>
+            </div>
+          </div>
+
+          <p>
+            Діагностика, обслуговування та підключення обладнання для дому і невеликих студій.
+            Фіксуємо вартість до початку робіт та пояснюємо кожен крок простою мовою.
+          </p>
+          <div class="hero-actions">
+            <a href="#request" class="btn btn-primary">Отримати консультацію</a>
+            <a href="#pricing" class="btn btn-secondary">Переглянути тарифи</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>24 год</strong>
+              <span>Середній термін діагностики</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Погодження кошторису до старту</span>
+            </div>
+            <div>
+              <strong>6 міс.</strong>
+              <span>Гарантія на виконані роботи</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <h2>Швидкий старт заявки</h2>
+          <p>Оберіть формат звернення та перейдіть до заповнення форми за 30 секунд.</p>
+          <ul class="hero-checklist">
+            <li>Перевірка вузлів та виявлення причини несправності</li>
+            <li>Підбір комплектуючих без нав'язування зайвого</li>
+            <li>Звіт та рекомендації після завершення</li>
+          </ul>
+          <a href="#request" class="btn btn-primary btn-full">Заповнити форму заявки</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Що входить у роботу</h2>
+          <p>Чіткі сценарії для щоденних задач та планового обслуговування</p>
+        </div>
+
+        <div class="cards-3">
+          <article class="card">
+            <div class="card-top">
+              <span class="card-num">01</span>
+              <span class="card-icon-badge" aria-hidden="true">◈</span>
+            </div>
+            <h3>Діагностика та перевірка</h3>
+            <p>Знаходимо джерело збою, оцінюємо стан елементів і даємо чесний прогноз доцільності ремонту.</p>
+          </article>
+          <article class="card">
+            <div class="card-top">
+              <span class="card-num">02</span>
+              <span class="card-icon-badge" aria-hidden="true">❖</span>
+            </div>
+            <h3>Профілактика та сервіс</h3>
+            <p>Очищення, заміна витратних деталей, калібрування та відновлення стабільної роботи.</p>
+          </article>
+          <article class="card">
+            <div class="card-top">
+              <span class="card-num">03</span>
+              <span class="card-icon-badge" aria-hidden="true">◎</span>
+            </div>
+            <h3>Підключення та налаштування</h3>
+            <p>Акуратний монтаж, перевірка під навантаженням і базова інструкція для щоденного користування.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Тарифні пакети (демо)</h2>
+          <p>Натисніть «Обрати пакет», щоб автоматично підставити його у форму заявки</p>
+        </div>
+
+        <div class="cards-3">
+          <article class="price-card">
+            <span class="price-label">Старт</span>
+            <h3>Діагностика</h3>
+            <div class="price-value">450 ₴</div>
+            <p>Підійде, якщо потрібно точно визначити проблему та отримати план дій.</p>
+            <ul>
+              <li>Повна перевірка пристрою</li>
+              <li>Список необхідних робіт</li>
+              <li>Оцінка строків та бюджету</li>
+            </ul>
+            <button type="button" class="btn btn-secondary btn-full choose-plan-btn" data-plan="Діагностика (450 ₴)">
+              Обрати пакет
+            </button>
+          </article>
+
+          <article class="price-card price-card-featured">
+            <span class="price-label popular">Популярний</span>
+            <h3>Сервіс під ключ</h3>
+            <div class="price-value">1 200 ₴</div>
+            <p>Комплексне обслуговування, усунення типових несправностей і налаштування.</p>
+            <ul>
+              <li>Діагностика + профілактика</li>
+              <li>Налаштування та тестування</li>
+              <li>Гарантія 6 місяців на роботи</li>
+            </ul>
+            <button type="button" class="btn btn-primary btn-full choose-plan-btn" data-plan="Сервіс під ключ (1 200 ₴)">
+              Обрати пакет
+            </button>
+          </article>
+
+          <article class="price-card">
+            <span class="price-label">Для бізнесу</span>
+            <h3>Регламент та супровід</h3>
+            <div class="price-value">2 900 ₴</div>
+            <p>Для невеликих офісів і студій, яким важлива стабільність щодня.</p>
+            <ul>
+              <li>Перевірка до 5 одиниць техніки</li>
+              <li>Пріоритетна реакція на запит</li>
+              <li>Звіт за результатами перевірки</li>
+            </ul>
+            <button type="button" class="btn btn-secondary btn-full choose-plan-btn" data-plan="Регламент та супровід (2 900 ₴)">
+              Обрати пакет
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container narrow">
+        <div class="section-head">
+          <h2>Часті запитання</h2>
+          <p>Коротко про те, як влаштований процес роботи</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Чи змінюється вартість уже після початку робіт?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-answer hidden">
+              <p>Будь-які додаткові роботи або деталі погоджуються заздалегідь. Без вашого підтвердження сума не збільшується.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Скільки часу займає типова заявка?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-answer hidden">
+              <p>Більшість стандартних перевірок і налаштувань виконується протягом одного робочого дня після узгодження часу.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Чи є цей сайт реальним сервісом?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-answer hidden">
+              <p>Ні, це демонстраційний проєкт у портфоліо веб-розробника Романа В.Є. Форма працює локально у браузері для тестування інтерфейсу.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="request" class="section section-alt">
+      <div class="container narrow">
+        <div class="form-box">
+          <h2>Залишити демо-заявку</h2>
+          <p class="form-note">Заповніть форму — дані перевіряться на стороні клієнта без відправки на комерційний сервер.</p>
+
+          <form id="lead-form" class="lead-form" novalidate>
+            <label for="lead-name">Ваше ім'я</label>
+            <input type="text" id="lead-name" placeholder="Наприклад: Олександр" required>
+
+            <label for="lead-contact">Телефон або e-mail</label>
+            <input type="text" id="lead-contact" placeholder="+380... або name@example.com" required>
+
+            <label for="lead-plan">Обраний пакет</label>
+            <select id="lead-plan">
+              <option value="Діагностика (450 ₴)">Діагностика (450 ₴)</option>
+              <option value="Сервіс під ключ (1 200 ₴)" selected>Сервіс під ключ (1 200 ₴)</option>
+              <option value="Регламент та супровід (2 900 ₴)">Регламент та супровід (2 900 ₴)</option>
+            </select>
+
+            <label for="lead-comment">Короткий опис задачі</label>
+            <textarea id="lead-comment" rows="3" placeholder="Опишіть задачу або зручний час зв'язку"></textarea>
+
+            <div id="lead-error" class="form-error hidden"></div>
+            <button type="submit" class="btn btn-primary btn-full">Надіслати заявку</button>
+            <div id="lead-success" class="form-success hidden">
+              Демо-заявку прийнято! У реальному проєкті ці дані пішли б у CRM або на пошту менеджера.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>Майстерня Світла</strong> • Демонстраційний лендинг у портфоліо веб-розробника Романа В.Є.</p>
+      <p class="footer-disclaimer">Некомерційний навчально-демонстраційний проєкт: ціни, послуги та форма заявки наведені виключно як приклад інтерфейсу.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
